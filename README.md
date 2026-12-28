@@ -4,23 +4,6 @@ A cinematic automotive showroom built around performance, design, and the storie
 
 **Live website:** https://monday.maeveflow.com
 
-## Preview
-
-Selected vehicles from the Monday collection:
-
-<p align="center">
-  <img src="public/media/cars/porsche-911-gt3-rs.jpg" alt="Porsche 911 GT3 RS" width="48%" />
-  <img src="public/media/cars/mercedes-amg-gt.jpg" alt="Mercedes-AMG GT" width="48%" />
-</p>
-<p align="center">
-  <img src="public/media/cars/bmw-m4.jpg" alt="BMW M4" width="48%" />
-  <img src="public/media/cars/ferrari-296-gtb.jpg" alt="Ferrari 296 GTB" width="48%" />
-</p>
-<p align="center">
-  <img src="public/media/cars/lamborghini-huracan-evo.jpg" alt="Lamborghini Huracán EVO" width="48%" />
-  <img src="public/media/cars/mclaren-750s.jpg" alt="McLaren 750S" width="48%" />
-</p>
-
 ## About
 
 Monday is a frontend-only automotive showcase. It brings together selected vehicles from multiple manufacturers in an editorial browsing experience, with cinematic media, restrained motion, and focused performance details.

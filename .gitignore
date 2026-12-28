@@ -22,3 +22,9 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Internal planning and agent notes
+/PRD.md
+/DESIGN.md
+/AGENTS.md
+/anti-slop/
